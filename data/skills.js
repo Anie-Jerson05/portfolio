@@ -1,0 +1,37 @@
+import {
+  SiHtml5,
+  SiJavascript,
+  SiReact,
+  SiNodedotjs,
+  SiExpress,
+  SiMongodb,
+  SiMysql,
+  SiTailwindcss,
+  SiBootstrap,
+  SiPostman,
+  SiVercel,
+  SiNetlify,
+  SiGit,
+  SiGithub,
+  SiFigma,
+} from "react-icons/si";
+import { FaCss3Alt } from "react-icons/fa6";
+
+export const skills = [
+  ["HTML5", SiHtml5, "#e34f26"],
+  ["CSS3", FaCss3Alt, "#1572b6"],
+  ["JavaScript", SiJavascript, "#d6ad00"],
+  ["React.js", SiReact, "#149eca"],
+  ["Node.js", SiNodedotjs, "#579b43"],
+  ["Express.js", SiExpress, "#333"],
+  ["MongoDB", SiMongodb, "#47a248"],
+  ["SQL", SiMysql, "#00758f"],
+  ["Tailwind CSS", SiTailwindcss, "#06b6d4"],
+  ["Bootstrap", SiBootstrap, "#7952b3"],
+  ["Postman", SiPostman, "#ff6c37"],
+  ["Vercel", SiVercel, "#111"],
+  ["Netlify", SiNetlify, "#00c7b7"],
+  ["Git", SiGit, "#f05032"],
+  ["GitHub", SiGithub, "#24292f"],
+  ["Figma", SiFigma, "#f24e1e"],
+];
